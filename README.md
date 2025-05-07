@@ -1,6 +1,6 @@
 ##Hi there 👋
 
-I'm Aina, a Computer Science student at Universiti Putra Malaysia 🎓  
+I'm Wan, a Computer Science student 🎓  
 Passionate about sustainable agriculture, app development, and solving real-world problems through tech 🌱💡
 
 - 🔭 I’m currently working on: A vertical farming app 
