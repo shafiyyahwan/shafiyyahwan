@@ -1,83 +1,90 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:CDB4DB,100:E8DFF5&height=200&section=header&text=Hello,%20World!&fontSize=45&fontColor=60417D&animation=fadeIn&fontAlignY=35"/>
+<img src="https://tenor.com/wdLPYwObjI.gif" width="180" alt="Usagi"/>
 
-### Computer Science Student
-Universiti Putra Malaysia (UPM)
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=35&color=B18CD9&center=true&vCenter=true&repeat=false&width=600&height=60&lines=print%28%22Hello%2C+World%21%22%29"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=A17ACB&center=true&vCenter=true&width=450&lines=Web+%26+Mobile+Development;Artificial+Intelligence;Internet+of+Things;Data+Science+%26+Analytics;UI%2FUX+Design" />
+**Computer Science Student · Universiti Putra Malaysia**
+
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=B18CD9&center=true&vCenter=true&width=500&lines=Learning.+Designing.+Developing.;A+little+better+every+day.;Currently+in+my+coding+era."/>
 
 </div>
 
 ---
 
-## 01 / About Me
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=25&color=B18CD9&repeat=false&width=500&height=45&lines=01.+A+Little+About+Me"/>
 
 I'm a Computer Science student at Universiti Putra Malaysia (UPM), passionate about technology, creative design and building meaningful digital solutions.
 
-My interests include:
-
-- Web & Mobile Application Development
-- Artificial Intelligence (AI)
-- Internet of Things (IoT)
-- Data Science & Analytics
-- UI/UX Design
-
----
-
-## 02 / Technologies & Tools
-
-### Programming Languages
-
-![Languages](https://skillicons.dev/icons?i=python,java,js,dart&theme=light)
-
-![SQL](https://img.shields.io/badge/SQL-9474B5?style=flat-square)
-
-### Frontend Development
-
-![Frontend](https://skillicons.dev/icons?i=vue,flutter,bootstrap,html,css&theme=light)
-
-### Backend & Database
-
-![Backend](https://skillicons.dev/icons?i=spring,flask,firebase,sqlite&theme=light)
-
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-### Artificial Intelligence & IoT
-
-![AI](https://skillicons.dev/icons?i=tensorflow,opencv,raspberrypi&theme=light)
-
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-
-### Development & Design Tools
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light)
+```python
+my_interests = [
+    "💻 Web & Mobile Application Development",
+    "🤖 Artificial Intelligence",
+    "🌐 Internet of Things",
+    "📊 Data Science & Analytics",
+    "🎨 UI/UX Design"
+]
+```
 
 ---
 
-## 03 / Honours & Awards
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=25&color=B18CD9&repeat=false&width=500&height=45&lines=02.+My+Digital+Toolbox"/>
 
-| Achievement | Competition | Project |
-| :--- | :--- | :--- |
-| 🥇 Gold Medal & Top 4 Finalist | FUSION 2026 Student Design Challenge | Terooka |
-| 🥈 Silver Medal | PEDi Colloquium 2026 | AeryHub |
-| 🏅 Finalist | Borneo HackWKND | TrackWise |
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-B5D8EB?style=flat-square)
+![Java](https://img.shields.io/badge/Java-FFD6A5?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFF1A8?style=flat-square)
+![Dart](https://img.shields.io/badge/Dart-BDE0FE?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-CDB4DB?style=flat-square)
+
+**Frontend Development**
+
+![Vue.js](https://img.shields.io/badge/Vue.js-B7E4C7?style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-A2D2FF?style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-D8B4E2?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-FFCAD4?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-BDE0FE?style=flat-square)
+
+**Backend & Database**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-CDEAC0?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-E2E2E2?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-FFE5A5?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-B5D8EB?style=flat-square)
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-FFB5B5?style=flat-square)
+
+**Artificial Intelligence & IoT**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FFD6A5?style=flat-square)
+![Keras](https://img.shields.io/badge/Keras-FFB5B5?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-CDEAC0?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-B2E2DF?style=flat-square)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-FFC8DD?style=flat-square)
+
+**Development & Design Tools**
+
+![Git](https://img.shields.io/badge/Git-FFCCB6?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-D8CFE8?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS_Code-BDE0FE?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-FFC8DD?style=flat-square)
 
 ---
 
-## 04 / GitHub Activity
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=25&color=B18CD9&repeat=false&width=500&height=45&lines=03.+Little+Wins%2C+Big+Milestones"/>
 
-<div align="center">
+> 🥇 **Gold Medal & Top 4 Finalist**
+>
+> FUSION 2026 Student Design Challenge  
+> Project: **Terooka**
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shafiyyahwan&show_icons=true&hide_border=true&bg_color=F5EFFA&title_color=8054BD&text_color=60417D&icon_color=A17ACB"/>
+> 🥈 **Silver Medal**
+>
+> PEDi Colloquium 2026  
+> Project: **AeryHub**
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shafiyyahwan&layout=compact&hide_border=true&bg_color=F5EFFA&title_color=8054BD&text_color=60417D"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shafiyyahwan&bg_color=F5EFFA&color=60417D&line=A17ACB&point=8054BD&area=true&hide_border=true"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:CDB4DB,100:E8DFF5&height=100&section=footer"/>
-
+> 🏅 **Finalist**
+>
+> Borneo HackWKND  
+> Project: **TrackWise**
