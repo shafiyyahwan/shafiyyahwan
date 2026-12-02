@@ -1,17 +1,18 @@
+<p align="center">
+  <img src="./usagi.gif" width="180" alt="Usagi"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=35&color=B18CD9&center=true&vCenter=true&repeat=false&width=600&height=60&lines=print%28%22Hello%2C+World%21%22%29"/>
+</p>
 
-<img src="https://tenor.com/wdLPYwObjI.gif" width="180" alt="Usagi"/>
+<p align="center">
+  <b>Computer Science Student · Universiti Putra Malaysia</b>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=35&color=B18CD9&center=true&vCenter=true&repeat=false&width=600&height=60&lines=print%28%22Hello%2C+World%21%22%29"/>
-
-**Computer Science Student · Universiti Putra Malaysia**
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=B18CD9&center=true&vCenter=true&width=500&lines=Learning.+Designing.+Developing.;A+little+better+every+day.;Currently+in+my+coding+era."/>
-
-</div>
-
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&pause=1000&color=B18CD9&center=true&vCenter=true&width=600&height=45&lines=Learning.+Designing.+Developing.;Turning+ideas+into+reality.;Building+meaningful+digital+solutions."/>
+</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=25&color=B18CD9&repeat=false&width=500&height=45&lines=01.+A+Little+About+Me"/>
 
